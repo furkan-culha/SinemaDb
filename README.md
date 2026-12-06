@@ -151,6 +151,6 @@ Tarayıcıda `http://localhost:5173` adresine git.
 
 ---
 
-## 📝 Lisans
+## ⚖️ Lisans
 
 Bu proje eğitim ve kişisel gelişim amacıyla geliştirilmiştir.
