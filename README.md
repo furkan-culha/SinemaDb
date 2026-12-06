@@ -107,8 +107,8 @@ src/
 ### 1. Repoyu klonla
 
 ```bash
-git clone https://github.com/kullaniciadin/sinemadb.git
-cd sinemadb
+git clone https://github.com/furkan-culha/sinemaDb.git
+cd sinemaDb
 ```
 
 ### 2. Bağımlılıkları yükle
@@ -153,4 +153,4 @@ Tarayıcıda `http://localhost:5173` adresine git.
 
 ## 📝 Lisans
 
-MIT
+Bu proje eğitim ve kişisel gelişim amacıyla geliştirilmiştir.
